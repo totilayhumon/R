@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+ 
+    </head>
+    <body>
+        <a-scene>
+      
+            <a-sky color="cornflowerblue"></a-sky>
+
+            <a-camera>
+                <a-cursor fuse="true" fuse-timeout="1000"></a-cursor>
+            </a-camera>
+          
+            <a-plane rotation="-90 0 0" width="100" height="100" color="darkolivegreen"></a-plane>
+
+            
+            <a-sphere
+    position="-10 10 -3"
+    radius="0.5"
+    color="aquamarine"
+    animation__1="
+        property: visible;
+        from: true;
+        to: false;
+        dur:1000;
+        startEvents:click
+        
+    "
+      animation__2="
+   property: position;
+   from: -10 10 -3;
+   to: -5 2 4;
+   dur: 5000;
+   dir: alternate;
+   loop: true
+   "
+></a-sphere>
+            
+            <a-sphere
+    position="2 7 -3"
+    radius="0.5"
+    color="darkseagreen"
+    animation__1="
+        property: visible;
+        from: true;
+        to: false;
+        dur:1000;
+        startEvents: click
+        
+    "
+   animation__2="
+   property: position;
+   from: 2 7 -3;
+   to: 5 1 -1;
+   dur: 5000;
+   dir: alternate;
+   loop: true
+   "
+></a-sphere>
+            
+            <a-sphere
+    position="5 3 -3"
+    radius="0.5"
+    color="plum"
+    animation__1="
+        property: visible;
+        from: true;
+        to: false;
+        dur:1000;
+        startEvents: click
+        
+    "
+      animation__2="
+   property: position;
+   from: 5 3 -3;
+   to: -6 4 -5;
+   dur: 5000;
+   dir: alternate;
+   loop: true
+   "
+></a-sphere>
+            
+        </a-scene>
+    </body>
+</html>
